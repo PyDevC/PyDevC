@@ -12,6 +12,9 @@ I Like Compilers, GPUs, AMD, ROCm, NVIDIA, CUDA, PyTorch, Python, Neovim, my plu
 
 I have started to learn about compiler design in for AI engineer or may be GPU architect/GPU Compiler Engineer. 
 
+> What one programmer can do in one month, two programmers can do in two months.
+> <p align="right">Fred Brooks</p>
+
 > A language that doesn't affect the way you think about programming, is not worth knowing<br>
 > <p align="right">Alan J. Perlis</p>
 
