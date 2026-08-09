@@ -1,16 +1,13 @@
 # PythonDevelopmentContributor (PyDevC)
 
-I am Anushk Sharma aka PyDevC
+I am PyDevC
 
-Hire me :)
+Open To work -> Hire me :)
 
-My name doesn't mean that I have contributed to Python but it means that I one day want to be a core developer of python.
-
-I use neovim btw.
-
-I Like Compilers, GPUs, AMD, ROCm, NVIDIA, CUDA, PyTorch, Python, Neovim, my plugins, Shells, My Developer Workflow.
-
-I have started to learn about compiler design in for AI engineer or may be GPU architect/GPU Compiler Engineer. 
+- I use neovim btw.
+- Companies I would love to work in AMD, NVIDIA, Qualcomm, nothing more.
+- I like Open Source only when it's truly open source.
+- I learning about compilers in order to become AI compiler engineer in future.
 
 > What one programmer can do in one month, two programmers can do in two months.
 > <p align="right">Fred Brooks</p>
@@ -36,22 +33,21 @@ Things I am proud of that I built:
 - [my neovim config](https://github.com/PyDevC/nvim.git)
 - [kero](https://github.com/PyDevC/kero.git)
 - [model-cmp.nvim](https://github.com/PyDevC/model-cmp.nvim.git)
-- [model_server](https://github.com/PyDevC/model_server.git)
-- [Build Desktop](https://github.com/PyDevC/build_desktop.git)
+- [trench](https://github.com/PyDevC/trench.git)
 
 ## Achivements
-- [x] GPU accelerated Database aka Kero-Sine
+- [x] SQL Compiler written in MLIR (Kero-Sine)
 - [x] Started Contributing to PyTorch
 - [x] build my first neovim plugin (model-cmp.nvim)
+- [x] Second Place at PyTorch Docathon 2026 [see here](https://pytorch.org/blog/pytorch-docathon-2026-results/)
 
-### Goals
-- [ ] Contributing to torch-mlir (frontend to PyTorch models for LLVM IR)
-- [ ] Established Contribution to PyTorch (torchdynamo, compiler backend)
-- [ ] Learn CUDA and GPU related technology (CUTLass, etc.)
-- [ ] Build a Desktop Environment ( UnixSoul )
-- [ ] Learn Compilers
-- [ ] Contribute to MLIR
-- [ ] Contribute to LLVM
+## Goals
+
+- [ ] Get Internship in Compiler or AI company as AI compiler intern role
+- [ ] Build a Custom PyTorch Backend
+- [ ] Contribute to PyTorch 2.0 Compiler Stack
+- [ ] Contribute to Torch-mlir
+- [ ] Contribute to AMD Sharks
 
 #### Watch Me Grow
 
