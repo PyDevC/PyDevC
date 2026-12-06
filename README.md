@@ -7,7 +7,7 @@ Open To work -> Hire me :)
 - I use neovim btw.
 - Companies I would love to work in AMD, NVIDIA, Qualcomm, nothing more.
 - I like Open Source only when it's truly open source.
-- I learning about compilers in order to become AI compiler engineer in future.
+- I am learning about compilers in order to become AI compiler engineer in future.
 
 > What one programmer can do in one month, two programmers can do in two months.
 > <p align="right">Fred Brooks</p>
@@ -40,6 +40,7 @@ Things I am proud of that I built:
 - [x] Started Contributing to PyTorch
 - [x] build my first neovim plugin (model-cmp.nvim)
 - [x] Second Place at PyTorch Docathon 2026 [see here](https://pytorch.org/blog/pytorch-docathon-2026-results/)
+- [x] Started Contributing to LLVM/MLIR
 
 ## Goals
 
